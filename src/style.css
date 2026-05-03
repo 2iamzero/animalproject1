@@ -1,0 +1,53 @@
+body {
+    background-color: #f0f6fc;
+    margin: 0 auto;
+    max-height: 100vh;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+img {
+    width: 240px;
+    height: 180px;
+    margin: 5px 5px;
+}
+
+#app {
+    background-color: white;
+    text-align: center;
+    width: 80%;
+    height: fit-content;
+}
+
+#app .tab-bar {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    position: sticky;
+    top: 0;
+}
+
+.tab-bar div {
+    background-color: #d1d8e4;
+    padding: 20px 0px;
+    cursor: pointer;
+}
+
+.tab-bar .clicked {
+    background-color: white !important;
+}
+
+.tab-bar div:hover {
+    background-color: white;
+}
+
+#app .content {
+    display: flex;
+    flex-wrap: wrap; /* 이미지가 많으면 다음 줄로 넘김 */
+    justify-content: center;
+}
